@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T04:20:34.349Z",
+  "updatedAt": "2026-12-30T15:01:33.548Z",
   "debt": {
     "latest": {
       "period": "2026-Q3",
@@ -270,8 +270,8 @@
     "asOf": "2025-12-31"
   },
   "employed": {
-    "value": 5330672,
-    "period": "2026-Q2"
+    "value": 5346408,
+    "period": "2026-Q3"
   },
   "interest": {
     "year": 2025,
